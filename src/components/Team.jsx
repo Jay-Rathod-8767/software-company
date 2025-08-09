@@ -1,4 +1,4 @@
-import React from "react";
+import React from "react"
 import jay from "../assets/jay.jpg"
 import manesh from "../assets/manesh.jpg"
 import tushar from "../assets/tushar.jpg"
@@ -48,7 +48,7 @@ const teamMembers = [
 
 const Team = () => {
   return (
-    <div id="Team" className="w-full py-16 px-6 md:px-20 bg-gray-50 text-gray-800">
+    <div id="Team" className="git remote add origin https://github.com/Jay-Rathod-8767/software-company.gitw-full py-16 px-6 md:px-20 bg-gray-50 text-gray-800">
       <h2 className="text-4xl font-bold text-center mb-12">
         Meet Our <span className="text-amber-500">Team</span>
       </h2>
